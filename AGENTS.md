@@ -19,7 +19,6 @@ related:
   - docs/operacao.md
   - docs/index.md
 supersedes:
-  - CLAUDE.md
   - GEMINI.md
 supersededBy: []
 sensitivity: public
